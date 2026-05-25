@@ -1,0 +1,30 @@
+# Virtual Environment
+
+venv/
+env/
+
+# Python Cache
+
+**pycache**/
+*.pyc
+
+# YOLO Model Weights
+
+*.pt
+
+# VS Code
+
+.vscode/
+
+# Outputs
+
+outputs/
+
+# Logs
+
+*.log
+
+# OS Files
+
+.DS_Store
+Thumbs.db
